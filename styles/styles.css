@@ -1,0 +1,213 @@
+*{ 
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+h1{
+   font-family: "Roboto Condensed", sans-serif;
+   background-color: darksalmon;
+   text-align: center;
+}
+
+header{
+    background-color: darksalmon;
+     
+}
+
+nav{
+    text-transform: uppercase;
+    font-weight: bold;
+    
+}
+
+
+/*class de la botones de navegacion*/
+.navegacion{
+    display: flex;
+    justify-content: space-around;
+    
+
+}
+ main {
+    background-image: url(../assets/Universo-colores.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    
+ }
+
+h2{
+    font-family: "Oswald", sans-serif;
+    text-decoration: underline;
+    color: blueviolet;
+    display: flex;
+    justify-content: center;
+    
+}
+
+p{
+    font-family: "Roboto Condensed", sans-serif;
+
+}
+
+footer{
+    background-color: darksalmon;
+    margin-top: 10px;
+}
+
+.footerPadre {
+    display: flex;
+    justify-content: space-around;
+}
+
+h3{
+     font-family: "Roboto Condensed", sans-serif;
+}
+
+/*PAGINA DE INICIO*/
+
+.video-inicio {
+    display: flex;
+    justify-content: center;
+
+}
+
+.imginicio {
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+    margin-top: 20px;
+    
+}
+
+.artInicio {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+}
+
+.imgartinicio {
+    background-color: darksalmon;
+    border-radius: 5px;
+    padding: 2px;
+}
+
+
+/*PAGINA DE SERVICIOS*/
+
+/* class del article*/
+.servicios {
+    display: flex;
+    flex-direction: row;
+    background-color: darksalmon;
+    margin-top:  15px;
+    margin-right: 20px;
+    margin-left: 20px;
+    border-color: black;
+    border-radius: 10px;
+    padding: 2px;
+    
+}
+
+/*class de imagenes*/
+.imgservicios {
+    margin: 4px 15px 4px 4px;
+}
+
+
+
+/* class del Titutlo de cada imagen mas el texto debado*/
+.titulo-parrafo {
+    display: flex;
+    flex-direction: column;
+    
+}
+
+
+/*Pagina Quien Soy*/
+
+/*NO LOGRO QUE ME QUEDEN LOS ELEMENTOS ACOMODADOS */
+
+.quienSoy {
+    background-color: darksalmon;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: repeat(2,1fr);
+    grid-template-areas: 
+    "uno dos dos"
+    "dos dos tres";
+    gap: 5px;
+
+}
+
+.gridAreaUno {
+    grid-area:uno;
+
+}
+
+.gridAreaDos {
+    grid-area:dos;
+
+}
+
+.gridAreaTres {
+    grid-area:tres;
+
+}
+
+
+
+
+
+/*Pagina PodCast*/
+
+.podcast {
+    display: flex;
+    align-items: center;
+    background-color: darksalmon;
+    margin-top:  15px;
+    margin-right: 20px;
+    margin-left: 20px;
+    border-color: black;
+    border-radius: 10px;
+    padding: 2px;
+}
+
+/*Pagina de Contacto*/
+
+.form-label {
+    background-color: darksalmon;
+    font-family: "Roboto Condensed", sans-serif;
+    font-weight: bold;
+    margin-left: 15px;
+    border-radius: 5px;
+    padding: 2px;
+
+}
+
+/*ADAPTACION RESPONSIVE*/
+/* PAGINA DE INICIO*/
+
+@media (max-width:700px){
+   
+    .navegacion {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .imginicio {
+        flex-direction: column;
+    }
+
+}
+
+/* PAGINA DE SERVICIOS*/
+@media (max-width:700px) {
+    .servicios {
+        flex-direction: column;
+    }
+
+}
